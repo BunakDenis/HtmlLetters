@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Комерційна пропозиція — Two Comms</title>
+
+    <!-- Невеликий стиль для клієнтів, що його підтримують (не покладатися на нього повністю) -->
+    <style>
+      /* анімація — працює не у всіх клієнтах, але лишається як progressive enhancement */
+      @-webkit-keyframes fadeIn {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+
+      /* Деякі клієнти можуть підтримати селектори класів у head */
+      .fade-in {
+        -webkit-animation: fadeIn 0.8s ease-in-out;
+        animation: fadeIn 0.8s ease-in-out;
+      }
+    </style>
+  </head>
+
+  <body
+    style="
+      margin: 0;
+      padding: 0;
+      background-color: #0b0b12;
+      font-family: Inter, Roboto, 'Segoe UI', Arial, sans-serif;
+    "
+  >
+    <!-- wrapper table для кращої сумісності з Outlook -->
+    <table
+      role="presentation"
+      width="100%"
+      cellpadding="0"
+      cellspacing="0"
+      border="0"
+      style="background-color: #0b0b12; padding: 20px 0"
+    >
+      <tr>
+        <td align="center">
+          <!-- основний контейнер -->
+          <table
+            role="presentation"
+            width="640"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            style="
+              max-width: 640px;
+              width: 100%;
+              border-radius: 6px;
+              border: 1px solid rgba(139, 92, 246, 0.12);
+              background-color: #0c0c1e;
+              padding: 24px 28px;
+            "
+          >
+            <tr>
+              <td style="color: #ffffff">
+                <!-- Логотип (приклад). Більшість клієнтів запитують дозвіл на показ зовнішніх зображень -->
+                <table
+                  role="presentation"
+                  width="100%"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                >
+                  <tr>
+                    <td style="padding-bottom: 12px">
+                      <img
+                        id="logo"
+                        src="https://twocomms.shop/static/img/logo.svg"
+                        alt="Two Comms"
+                        width="96"
+                        style="
+                          display: block;
+                          border: 0;
+                          outline: none;
+                          text-decoration: none;
+                          max-width: 96px;
+                          height: auto;
+                          -ms-interpolation-mode: bicubic;
+                          transition: color 0.3s ease-in-out;
+                        "
+                      />
+                    </td>
+                  </tr>
+                </table>
+
+                <!-- Заголовок -->
+                <h1
+                  class="fade-in"
+                  style="
+                    margin: 0 0 18px 0;
+                    font-size: 22px;
+                    line-height: 1.2;
+                    color: #ffffff;
+                    font-weight: 700;
+                  "
+                >
+                  Вас вітає команда бренду сучасного Українського одягу
+                  <a
+                    href="https://twocomms.shop/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style="color: #6366f1; text-decoration: none"
+                    >Two Comms
+                  </a>
+                </h1>
+
+                <!-- Текст (інлайн кольори та відступи) -->
+                <p
+                  style="
+                    margin: 12px 0 8px 0;
+                    color: #d1d5db;
+                    line-height: 1.5;
+                    font-size: 15px;
+                  "
+                >
+                  Мене звати <strong>Денис</strong>.<br />
+                  Ми створюємо худі та футболки преміальної якості у сучасному
+                  мілітарі-стилі.
+                </p>
+
+                <!-- Контактна інформація + іконки у вигляді inline SVG -->
+                <div style="margin-top: 20px">
+                  <h3
+                    style="
+                      margin: 0 0 8px 0;
+                      color: #e6e9ef;
+                      font-size: 16px;
+                      font-weight: 600;
+                    "
+                  >
+                    Ознайомитись із колекціями можна тут:
+                  </h3>
+
+                  <!-- Ссилки: інлайн-стилі щоб колір працював скрізь -->
+                  <p style="margin: 10px 0 4px 0">
+                    <!-- Globe SVG -->
+                    <a
+                      href="https://twocomms.shop/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style="
+                        text-decoration: none;
+                        color: #ffffff;
+                        font-size: 15px;
+                        line-height: 1.5;
+                      "
+                    >
+                      <span
+                        style="
+                          vertical-align: middle;
+                          display: inline-block;
+                          margin-left: 5px;
+                          margin-right: 10px;
+                        "
+                      >
+                        <!-- простий globe svg -->
+                        <img src="https://img.icons8.com/?size=20&id=30623&format=png&color=000000" alt="site-link-icon">
+                      </span>
+                      Офіційний сайт
+                    </a>
+                  </p>
+
+                  <p style="margin: 6px 0 0 0">
+                    <a
+                      href="https://www.instagram.com/twocomms/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style="
+                        text-decoration: none;
+                        color: #ffffff;
+                        font-size: 15px;
+                        line-height: 1.5;
+                      "
+                    >
+                      <span
+                        style="
+                          vertical-align: middle;
+                          display: inline-block;
+                          margin-right: 8px;
+                        "
+                      >
+                        <!-- Instagram SVG (простий) -->
+                        <img src="https://img.icons8.com/?size=30&id=nj0Uj45LGUYh&format=png&color=000000" alt="instagram-link-icon">
+                      </span>
+                      Instagram
+                    </a>
+                  </p>
+                </div>
+
+                <!-- Розділ пропозицій -->
+                <div
+                  style="
+                    margin-top: 18px;
+                    color: #9b9ceb;
+                    font-size: 15px;
+                    line-height: 1.5;
+                  "
+                >
+                  <p style="margin: 0 0 6px 0; color: #9b9ceb">
+                    <strong>Ми пропонуємо:</strong>
+                  </p>
+                  <ul style="margin: 6px 0 0 18px; padding: 0; color: #9b9ceb">
+                    <li style="margin: 6px 0">
+                      Вигідні оптові знижки — чим більший обсяг замовлення, тим
+                      нижча ціна.
+                    </li>
+                    <li style="margin: 6px 0">
+                      Тестову ростовку будь-якого принта при укладанні договору.
+                    </li>
+                    <li style="margin: 6px 0">
+                      Гарантоване повернення протягом 14 днів, якщо якість не
+                      відповідатиме очікуванням.
+                    </li>
+                  </ul>
+                </div>
+
+                <!-- Ціни (інлайн стилі) -->
+                <div
+                  style="
+                    margin-top: 14px;
+                    padding: 12px;
+                    border-radius: 6px;
+                    background-color: rgba(255, 255, 255, 0.02);
+                  "
+                >
+                  <h3
+                    style="margin: 0 0 8px 0; color: #e6e9ef; font-size: 16px"
+                  >
+                    Худі (фліс):
+                  </h3>
+                  <ul style="margin: 6px 0 0 18px; padding: 0; color: #d1d5db">
+                    <li style="margin: 4px 0">
+                      8–15 шт = <strong>1300 грн</strong>
+                    </li>
+                    <li style="margin: 4px 0">
+                      16–31 шт = <strong>1250 грн</strong>
+                    </li>
+                    <li style="margin: 4px 0">
+                      32–63 шт = <strong>1200 грн</strong>
+                    </li>
+                    <li style="margin: 4px 0">
+                      64–99 шт = <strong>1175 грн</strong>
+                    </li>
+                    <li style="margin: 4px 0">
+                      100+ шт = <strong>1150 грн</strong>
+                    </li>
+                  </ul>
+
+                  <h3
+                    style="
+                      margin: 12px 0 8px 0;
+                      color: #e6e9ef;
+                      font-size: 16px;
+                    "
+                  >
+                    Футболки:
+                  </h3>
+                  <ul style="margin: 6px 0 0 18px; padding: 0; color: #d1d5db">
+                    <li style="margin: 4px 0">
+                      8–15 шт = <strong>540 грн</strong>
+                    </li>
+                    <li style="margin: 4px 0">
+                      16–31 шт = <strong>520 грн</strong>
+                    </li>
+                    <li style="margin: 4px 0">
+                      32–63 шт = <strong>500 грн</strong>
+                    </li>
+                    <li style="margin: 4px 0">
+                      64–99 шт = <strong>490 грн</strong>
+                    </li>
+                    <li style="margin: 4px 0">
+                      100+ шт = <strong>480 грн</strong>
+                    </li>
+                  </ul>
+                </div>
+
+                <!-- Умови тестового замовлення -->
+                <div
+                  style="
+                    margin-top: 14px;
+                    color: #9b9ceb;
+                    font-size: 15px;
+                    line-height: 1.5;
+                  "
+                >
+                  <p style="margin: 0; color: #9b9ceb">
+                    <strong>Умови тестового замовлення:</strong><br />
+                    Ви можете оформити пробну ростовку будь-якого принта при
+                    укладанні договору. Якщо якість задовольняє — оплачуєте
+                    товар. Якщо ні — протягом 14 днів повертаєте у початковому
+                    стані.
+                  </p>
+                </div>
+
+                <!-- Footer -->
+                <div
+                  style="
+                    margin-top: 18px;
+                    font-size: 14px;
+                    color: #bfc1c8;
+                    line-height: 1.5;
+                  "
+                >
+                  <p style="margin: 0 0 8px 0; color: #bfc1c8">
+                    <strong>Контакти менеджера:</strong><br />
+                    066-49-888-69<br />
+                    063-18-90-361 (Viber, Telegram)
+                  </p>
+
+                  <p style="margin: 0">
+                    Дякуємо за інтерес до
+                    <a
+                      href="https://twocomms.shop/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style="color: #6366f1; text-decoration: none"
+                    >
+                      &copy;Two Comms </a
+                    ><br />
+                    Будемо раді співпраці <img style="margin-left: 5px;" src="https://img.icons8.com/?size=20&id=Ooy0II0d7Yq9&format=png&color=000000" alt="ukraine-heart-icon">
+                  </p>
+                  
+                </div>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
